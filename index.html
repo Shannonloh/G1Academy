@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="index.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://unicons.iconscout.com/release/v4.0.0/css/line.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <a href="#" class="nav_logo"
+          ><img src="G1 Academy logo.png" /> G1 Academy</a
+        >
+        <ul class="nav_items">
+          <li class="nav_item">
+            <a href="#" class="nav_link" id="form-open">Student</a>
+            <a href="#" class="nav_link">Admin</a>
+            <a href="#" class="nav_link">Lecturer</a>
+            <a href="#" class="nav_link">Contact</a>
+            <a href="#" class="nav_link" id="about-link">About</a>
+          </li>
+        </ul>
+        <div class="dropdown" id="about-dropdown">
+          <div class="dropdown-column">
+            <h4>OVERVIEW</h4>
+            <ul>
+              <li><a href="#">Vision, Mission and Values</a></li>
+              <li><a href="#">Enterprise</a></li>
+              <li><a href="#">Global</a></li>
+              <li><a href="#">Corporate Information</a></li>
+              <li><a href="#">Institutional Video</a></li>
+              <li><a href="#">Publications</a></li>
+              <li><a href="#">G1 Academy Documentary</a></li>
+              <li><a href="#">Statutes & Regulations</a></li>
+              <li><a href="#">Service Commitment</a></li>
+              <li><a href="#">Code of Conduct for NUS Staff</a></li>
+              <li><a href="#">Departments A-Z</a></li>
+            </ul>
+          </div>
+          <div class="dropdown-column">
+            <h4>LEADERSHIP</h4>
+            <ul>
+              <li><a href="#">Board of Trustees</a></li>
+              <li><a href="#">G1 Academy President</a></li>
+              <li><a href="#">Management</a></li>
+            </ul>
+          </div>
+          <div class="dropdown-column">
+            <h4>OUR HERITAGE</h4>
+            <ul>
+              <li><a href="#">History</a></li>
+              <li><a href="#">Chancellors</a></li>
+              <li><a href="#">Former Vice-Chancellors & Presidents</a></li>
+            </ul>
+          </div>
+          <div class="dropdown-column">
+            <h4>RESOURCES</h4>
+            <ul>
+              <li><a href="#">Academic and Research Staff Profile</a></li>
+              <li><a href="#">Calendar</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">E-cards</a></li>
+              <li><a href="#">Library</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="home">
+      <div class="form_container">
+        <i class="uil uil-times form_close"></i>
+
+        <div class="form login_form">
+          <form action="#">
+            <h2>Login</h2>
+
+            <div class="input_box">
+              <input
+                type="text"
+                id="studentId"
+                placeholder="Enter Student ID"
+                required
+              />
+              <i class="uil uil-user email"></i>
+            </div>
+            <div class="input_box">
+              <input
+                type="password"
+                id="password"
+                placeholder="Enter Password"
+                required
+              />
+              <i class="uil uil-lock password"></i>
+              <i class="uil uil-eye-slash pw_hide"></i>
+            </div>
+
+            <div class="option_field">
+              <span class="checkbox">
+                <input type="checkbox" id="check" />
+                <label for="check">Remember me</label>
+              </span>
+              <a href="#" class="forgot_pw">Forgot password</a>
+            </div>
+
+            <button
+              class="button"
+              onclick="location.href='studentHome-sidebar.html'"
+            >
+              Login Now
+            </button>
+            <div class="login_signup">
+              Don't have an account? <a href="#" id="signup">Register</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="form registeration_form">
+          <form action="#">
+            <h2>Register</h2>
+
+            <div class="input_box">
+              <input type="email" placeholder="Enter Student ID" required />
+              <i class="uil uil-user email"></i>
+            </div>
+            <div class="input_box">
+              <input type="password" placeholder="Create Password" required />
+              <i class="uil uil-lock password"></i>
+              <i class="uil uil-eye-slash pw_hide"></i>
+            </div>
+            <div class="input_box">
+              <input type="password" placeholder="Confirm Password" required />
+              <i class="uil uil-lock password"></i>
+              <i class="uil uil-eye-slash pw_hide"></i>
+            </div>
+
+            <button class="button">Register Now</button>
+
+            <div class="login_signup">
+              Already have an account? <a href="#" id="login">Login</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top"></div>
+
+      <div class="footer-container">
+        <div class="footer-row">
+          <div class="footer-column">
+            <h4 class="footer-title">Follow Us</h4>
+            <hr class="footer-line" />
+            <p>
+              <a href="https://www.facebook.com/"
+                ><i class="fa-brands fa-facebook fb-icon"></i
+              ></a>
+              <a href="https://www.youtube.com/"
+                ><i class="fa-brands fa-youtube yt-icon"></i
+              ></a>
+              <a href="https://twitter.com/"
+                ><i class="fa-brands fa-twitter tw-icon"></i
+              ></a>
+              <a href="https://www.pinterest.com/"
+                ><i class="fa-brands fa-pinterest pt-icon"></i
+              ></a>
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-title">Useful Links</h4>
+            <hr class="footer-line" />
+            <p><a href="#" class="footer-link">Your Account</a></p>
+            <p><a href="#" class="footer-link">Privacy and Policy</a></p>
+            <p><a href="#" class="footer-link">Help</a></p>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-title">Contact Us</h4>
+            <hr class="footer-line" />
+            <p><i class="fas fa-home"></i> Inazuma, Narukami Island</p>
+            <p><i class="fas fa-envelope"></i> Raiden333@gmail.com</p>
+            <p><i class="fas fa-phone"></i> + 01 33 44 88</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2025 Copyright</div>
+      </div>
+    </footer>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="index.js"></script>
+  </body>
+</html>

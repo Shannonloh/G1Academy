@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Course Enrollment</title>
+    <link rel="stylesheet" href="enrollCourses.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h3>Enroll for Courses</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Course Code</th>
+            <th>Course Name</th>
+            <th style="text-align: right"></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="course" data-capacity="3" data-enrolled="false">
+            <td class="course-code">CS1102S</td>
+            <td class="course-name">
+              Computer Organization & Architecture
+              <p class="message"></p>
+            </td>
+            <td style="text-align: right">
+              <button class="enroll-btn">Enroll</button>
+            </td>
+          </tr>
+
+          <tr class="course" data-capacity="0" data-enrolled="false">
+            <td class="course-code">CS1103S</td>
+            <td class="course-name">
+              Data Structures & Algorithms
+              <p class="message"></p>
+            </td>
+            <td style="text-align: right">
+              <button class="enroll-btn">Enroll</button>
+            </td>
+          </tr>
+
+          <tr class="course" data-capacity="3" data-enrolled="false">
+            <td class="course-code">CS2107</td>
+            <td class="course-name">
+              Introduction to Information Security
+              <p class="message"></p>
+            </td>
+            <td style="text-align: right">
+              <button class="enroll-btn">Enroll</button>
+            </td>
+          </tr>
+
+          <tr class="course" data-capacity="3" data-enrolled="false">
+            <td class="course-code">CS2104</td>
+            <td class="course-name">
+              Programming Languages
+              <p class="message"></p>
+            </td>
+            <td style="text-align: right">
+              <button class="enroll-btn">Enroll</button>
+            </td>
+          </tr>
+
+          <tr class="course" data-capacity="3" data-enrolled="false">
+            <td class="course-code">CS3230</td>
+            <td class="course-name">
+              Design and Analysis of Algorithms
+              <p class="message"></p>
+            </td>
+            <td style="text-align: right">
+              <button class="enroll-btn">Enroll</button>
+            </td>
+          </tr>
+
+          <tr class="course" data-capacity="3" data-enrolled="false">
+            <td class="course-code">CS3247</td>
+            <td class="course-name">
+              Game Development
+              <p class="message"></p>
+            </td>
+            <td style="text-align: right">
+              <button class="enroll-btn">Enroll</button>
+            </td>
+          </tr>
+
+          <tr class="course" data-capacity="0" data-enrolled="true">
+            <td class="course-code">CS2106</td>
+            <td class="course-name">
+              Introduction to Operating Systems
+              <p class="message"></p>
+            </td>
+            <td style="text-align: right">
+              <button class="enroll-btn">Enroll</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <script src="enrollCourses.js"></script>
+  </body>
+</html>

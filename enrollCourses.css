@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: url("library.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #5d4037;
+}
+
+/* .topbar {
+  width: 100%;
+  background: #2c3e50;
+  color: white;
+  padding: 16px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 600;
+} */
+
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 20px 30px;
+  max-width: 950px;
+  width: 95%;
+  /* box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25); */
+  /* margin-top: 100px; */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  vertical-align: top;
+}
+
+th {
+  background: #795548;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+}
+
+td.course-code {
+  /* font-weight: 600; */
+  color: #2c3e50;
+  width: 120px;
+}
+
+td.course-name {
+  font-size: 16px;
+  /* font-weight: 500; */
+  color: #2c3e50;
+}
+
+.enroll-btn {
+  background: #795548;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  /* font-weight: 500; */
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.enroll-btn:hover:not(:disabled) {
+  background: #4d352e;
+}
+
+.enroll-btn:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+.message {
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.success {
+  color: #2e7d32;
+}
+
+.error {
+  color: #c62828;
+}

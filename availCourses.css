@@ -1,0 +1,174 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+
+/* General body styling */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 20px;
+  background-color: #ffffff;
+}
+
+h3 {
+  text-align: center;
+  color: #795548;
+  margin-bottom: 20px;
+}
+
+.filter-box {
+  background: #ffffff;
+  max-width: 800px;
+  margin: 0 auto 30px auto;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 3px 2px 6px #795548;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.filter-box input,
+.filter-box select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.course-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #795548;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 20px #795548;
+}
+
+.course-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.course-content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.course-date {
+  font-size: 0.8em;
+  color: #888;
+}
+
+.course-card h2 {
+  font-size: 1.2em;
+  margin: 0;
+  color: #795548;
+  font-weight: bold;
+}
+
+.course-card p {
+  font-size: 0.9em;
+  color: #555;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.tags {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.tags span {
+  background-color: #795548;
+  color: white;
+  padding: 2px 8px;
+  font-size: 0.75em;
+  border-radius: 5px;
+}
+
+.course-card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.course-card a:hover {
+  cursor: pointer;
+}
+
+.enroll-box {
+  max-width: 400px;
+  margin: 30px auto;
+  padding-top: 3px;
+  padding-bottom: 25px;
+  background: 10px;
+  background-color: #a77c6c;
+  border-radius: 10px;
+  box-shadow: #795548;
+  text-align: center;
+}
+
+.enroll-btn {
+  display: inline-block;
+  background: #795548;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.enroll-btn:hover {
+  background: #795548;
+}
+
+.studentHome-box {
+  max-width: 400px;
+  margin: 30px auto;
+  padding-top: 3px;
+  padding-bottom: 25px;
+  background: #f0f0ff;
+  border-radius: 10px;
+  box-shadow: #795548;
+  text-align: center;
+}
+
+.studentHome-btn {
+  display: inline-block;
+  background: #795548;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.studentHome-btn:hover {
+  background: #795548;
+}
+
+/* Responsive adjustments */
+@media (max-width: 650px) {
+  .course-list {
+    grid-template-columns: 1fr;
+  }
+}
